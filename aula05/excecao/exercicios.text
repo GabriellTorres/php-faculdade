@@ -1,0 +1,26 @@
+1) Crie uma exceção ProdutoException em um arquivo PHP homônimo.
+
+2) Crie na classe Produto um método validar() que valide os
+   dados de Produto e lance uma exceção ProdutoException caso
+   um de seus dados não satisfaça as condições abaixo:
+   - id deve ser um número não negativo
+   - descrição deve ter de 2 a 100 caracteres
+
+3) Crie um arquivo "cadastro.php" que solicite ao usuário os
+   dados de um produto (id e descrição) e os valide, utilizando
+   um objeto de produto.
+
+4) Crie uma interface e arquivo PHP RepositorioProdutos que contenha
+   os seguintes métodos:
+    obterComId($id): Produto
+    adicionar(Produto $p)
+   Entao crie uma classe e arquivo PHP RepositorioProdutosEmJSON em
+   que o método "adicionar" crie um arquivo cujo nome é o id do produto
+   com a extensão JSON, ex. "1.json". O método "obterComId" deve ler
+   o produto do respectivo arquivo.
+   Se o arquivo não existir ao obter o id, deve-se lançar uma exceção
+   do tipo RepositorioException, a ser criada por você.
+   DICA: file_exists() checa se um arquivo existe.
+
+5) Modifique o arquivo "cadastro.php" para salvar o produto na com
+   o repositório criado anteriormente.

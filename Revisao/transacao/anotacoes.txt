@@ -1,0 +1,18 @@
+Utilizada quando é fita alteração em mais de uma linha do bd
+
+verificar se transação etsa aberta - $pdo->inTransaction()
+
+Strat Transaction - $pdo->beginTransaction();
+
+comandos necessários (INSERT, UPDATE, REPOVE,...)
+
+COMMIT || ROLBACK $pdo->commit() || $pdo->rollBack();
+
+try/Catch para comandos de transaçao
+
+catch com pdoException
+
+
+if(! $pdo->inTransaction()){
+    $pdo->beginTransaction();
+}

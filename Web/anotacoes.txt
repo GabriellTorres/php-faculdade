@@ -1,0 +1,36 @@
+Status
+ 100 - 199 : informação
+ 200 - 299 : sucesso
+ 300 - 399 : redirecionamento
+ 400 - 499 : erro do cliente
+ 500 - 599 : erro do servidor
+
+Heredoc -> permite variáveis
+Nowdoc  -> não permite variáveis
+
+<<<ACME
+    codigo Html, Mysql, etc...
+   ACME;
+
+utilizar status http para resposta de erro;
+    http_response_code( 500 );
+
+se action="", envia os dados para a mesma página
+
+$_GET[ propriedade name do input ]
+$_POST[ propriedade name do input ]
+
+array_key_exists - variável pode estar nula
+
+htmlspecialchars - evita injeção de script
+
+
+PROTOCOLO HTTP ==================================
+
+inicio -                request e response
+bloco de cabaçalhos -   cabeçalhos
+corpo -                 conteudo
+
+cabeçalho - location (redirecionar usuário)
+
+MIME -

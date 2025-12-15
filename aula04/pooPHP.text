@@ -1,0 +1,27 @@
+class Contato{}
+
+por padrão, atributos publicos
+
+"->" para acessar o que há dentro da classe
+:: para acessar métodos estáticos
+
+$this-> nome ("$" vai para o this e sai da variável)
+
+construtor e destrutor
+construtor - new()
+destrutor - delete()
+
+métodos com "__" - métodos mágicos
+                 - Excecutam sem chamadas
+
+não possio sobrecar de métodos, portamto, apenas um construtor (utilizar parãmetros por default para simular a sobrecarga)
+
+parent:: chama algo da classe pai, substitui o super()
+
+self:: chama algo estatico dentro da própria classe
+
+
+
+
+Extra:
+Garbage collector - se não desalocar, o compilador desaloca a variável

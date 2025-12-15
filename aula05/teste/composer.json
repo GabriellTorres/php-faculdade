@@ -1,0 +1,16 @@
+{
+    "name": "aluno/teste",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "gb"
+        }
+    ],
+    "require": {
+        "phputil/extenso": "^2.0"
+    }
+}

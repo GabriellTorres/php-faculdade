@@ -1,0 +1,14 @@
+
+Renderização lado do servidor - html vem com dados
+                              - Ajuda na otimização de busca
+
+API - Application Programing Interface
+
+REST - 
+RESTFull - Verbos http, urls padronizadas, retornos de status; 
+
+$_SERVER - pegar o metodo http
+
+URL é uma especialização de uma URI (localizador)
+URI - identificador de recurso uniformizado
+

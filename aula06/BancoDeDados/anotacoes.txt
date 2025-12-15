@@ -1,0 +1,47 @@
+DDL - CREATE    |   ALTER    | DROP...
+DML - INSERT    |   UPDATE   | DELETE
+SQL - SELECT    
+
+user como chave primária um atributo não relacional.
+    -Geralmente um id int
+        .Porém pode gerar um hash para ter mais segurança.
+
+Varchar(7) - Em disco, ocupa apenas o que há na variável
+Char(7) - Em disco, ocupará sempre 7 caracteres (ocupa sempre o limite)
+
+Double  
+Decimal - Melhor a ser usado para valores financeiros, seu arredondamento é mais preciso 
+Float 
+
+ENGINE = INNODB - suporte a controle de transação
+ENGINE = MEMORY - mantém apenas na memória, funciona qunado o servidor esta em memória
+
+constraint fk_produto_departamento.id
+FORENGN KEY (departamento_id) REFERENCES departamento(id)
+ON DELETE restrict ON UPDATE cascade
+
+{ CASCADE | RESTRICT | SET NULL | SET DEFAULT | NO ACTION }
+cascade - em cascata
+restrict - restrição, não deixa
+set null - se remover departamento, seta null na fk
+set default - seta o padrão após remoção
+no action - não faz nada
+
+INNER JOIN - interscção
+LEFT JOIN - SeLeciona a tabela da esquerda sem preocupação com a da direita 
+RIGHT JOIN - SeLeciona a tabela da direita sem preocupação com a da esquerda 
+
+Ao usar função de agregação no select, todos os outros campos que não forem funções, deveram ser agrupados
+
+
+
+=================================== // dll - biblioteca universal, pode ser executada em qualquer programa. Státicas na memória
+
+
+
+PHP Data Objects = PDO
+
+SQLite: banco que não precisa de um sgbd
+        é um arquivo
+
+Traversable - transforma em percorrível, passa a ser porssível percorrer em um foreach

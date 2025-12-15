@@ -1,0 +1,5 @@
+excecao
+    - throw new Exception(''); lança exceção
+
+    - try{}catch{}
+        -bom ter um cath que captura tudo (Excpetion); 

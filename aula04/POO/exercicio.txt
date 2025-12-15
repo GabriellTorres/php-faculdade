@@ -1,0 +1,7 @@
+2) A partir di cpodigo  de aula04, crie uma classe
+    RepositorioContatosEmBDR que armazene os contatos em 
+    um banco de dados relacional (BDR)
+
+    Utilize o banco de dados "aula06" e crie uma tabela "completa".
+
+    Modifique "main.php" para utilizar o novo repositorio;

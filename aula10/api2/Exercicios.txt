@@ -1,0 +1,13 @@
+EXERCICIOS
+
+1) Faça  um CRUD de livros através de uma API RESTful.
+
+Por simplificação, um livro deve ter apenas id, nome, autor e editora, todos string;
+
+Implemente as seguintes URLs, para interagir, com o banco de dados:
+
+a) GET /livros          -> Retorna todos os livros
+b) GET /livros/123      -> Retorna apenas o livro com id 123
+c) DELETE /livros/123   -> Remove livro com id 123
+d) POST /livros         -> Adciona um livro
+e) PUT /livrps/123      -> Altera o livro com id 123

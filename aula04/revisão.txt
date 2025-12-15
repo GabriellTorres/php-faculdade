@@ -1,0 +1,44 @@
+objeto tem a instância de uma classe
+
+pensar em comportamentos e depois pense em dados
+
+classe - modela as carácteristicas de uma enridade real - comportamentos relacionados a entidade
+
+polimorfimo - mudança de forma. Métodos se comportam de maneira diferente dependnedo da classe instânciada
+
+interface - não diz sobre implementação, apenas obriga a utilizar um método
+
+Acoplamento - quanto menos melhor, reuso , grau de interdependencia entre módulos
+
+Coesao - quanto mais, mehlor, cada módulo deve executar unicamente sua funcionalidade
+
+Encapsulamento - ocultar um comportamento, não expor detalhes de baixo nível (public , private, protected)
+
+Classe Abstrata - deixar algum comportamento existente e outors comportamentos em aberto para as classes filhas
+
+Classe final - não pode ter filhas
+
+É possível implementar diversas interfaces, porém extender apenas uma classe
+
+sobreescrita - na classe filha muda o comportamento, porém mantém a assinatura
+
+sobrecarga - na própria classe ou na classe filha, muda os parâmetors do método mas mantém o nome
+
+varíavel static - apenas um instancia na memória, estára do inicio ao fim da classe
+                - executada apenas uma vez na aplicação
+                - geralmente para guardar algo na memória até o fim do prgrama
+
+método static - pode chamar sem instanciar a classe
+
+
+
+
+
+
+
+
+
+
+
+Extra:
+Serializar - transformar em uma string

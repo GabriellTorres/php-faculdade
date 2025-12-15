@@ -1,0 +1,15 @@
+1) Crie um script "transferencia.php" que permita fazer a
+   transferência de valores entre contas, solicitando o
+   CPF de origem, o CPF de destino e o valor a ser transferido.
+
+   A transferência somente deve ocorrer se:
+   a) A conta origem existir;
+   b) A conta destino existir;
+   c) A conta origem contiver o saldo solicitado.
+
+   Faça a transferência utilizando controle de transação.
+
+   11111111111
+   22222222222
+
+   33333333333

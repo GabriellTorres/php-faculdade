@@ -1,0 +1,4 @@
+"@" na frente de uma função, sumprome o warnning;
+ex: @file_get_contents;
+
+json encode não é capaz de tranformar um atributo privado;

@@ -1,0 +1,4 @@
+Uso invés de herança
+    - define uma característica 
+    - criar atributos e método que fara parte da classe que o chamar
+    - não implementa interface e nem herança

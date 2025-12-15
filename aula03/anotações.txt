@@ -1,0 +1,11 @@
+emoji é um Unicode de 4bytes
+
+byte = 8 bits 2^8 = 256 valores
+
+utf-8 8bit
+utf-16 2Bytes
+utf-32  4Bytes
+
+funções para string
+
+sprintf() - retornar ao invés de imprimir

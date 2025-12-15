@@ -1,0 +1,26 @@
+CORS - Cross-origin Resouce Sharing
+ Estimula que deve ter a mesma origem para utilizar alguns recusos
+    - protocolo
+    - porta
+    - domínio
+
+ Utilizar método OPTIONS para saber quais requisições são permitidas
+
+Requisição
+ OPTIONS /contatos HTTP/1.1
+ Access-Control-Request-Method: POST
+
+Servidor
+ header('Acess-Cotrol-Allow-Origin: http://localhost:5143')
+ header('Access-Control-Allow-Method: Post, Get)
+
+Se "Access-Control-Request-Method:" bater, será possível realizar a requisição
+
+Saida padrão: saída onde esta sendo executado
+
+file_get_contents('php:input') - pega o conteúdo do corpo
+
+json_decode - transforma a string json  em um array
+
+
+Requisições put ao mesmo dado e ao mesmo tempo - versionamento do banco de dados

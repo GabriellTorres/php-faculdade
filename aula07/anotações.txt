@@ -1,0 +1,14 @@
+ORM - Object Relantionship Manager
+
+=====================TRANSAÇÔES========================
+garantir que um conjunto de operações ocorra por completo ou não ocorra
+ -atomicidade (faz tudo ou não faz nada)
+ -committ e rollback
+
+atomicidade
+ -atomicidade
+ -concistencia
+ -isolamento
+ -durabilidade 
+
+ rowCount() - conta quantas linhas o sql trouxe da consulta

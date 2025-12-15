@@ -1,0 +1,15 @@
+Interface Throwalbe
+
+    - Exception - implementa Throwalbe
+        .RuntimeException 
+        .LogicException
+
+assumir que qualquer método em um repositório pode lançar RepositorioException
+
+o catch do try/catch deve capturar uma excecao que o código do try possa lançar
+
+
+
+
+
+SGDB - responsável por garantir integridade, conciestência, concorreência e etc...

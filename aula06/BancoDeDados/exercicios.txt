@@ -1,0 +1,27 @@
+1) Crie um script remocao.php que solicite ao usuário o 
+   id de um produto a ser removido, após listar os produtos.
+   Execute a remoção se protegendo contra a injeção de SQL.
+   Verifiquese o produto foi corretamente removido,
+   checando quantos registros foram afetados pela remoção
+   (método rowCount() do PDOStatement).
+
+2) Crie um script preco.php que permita fornecer um percentual
+   de aumento do preco, ex. "10", e faça o reajuste do preço de 
+   todos os produtos no percentual informado.
+   O cálculo do percentual deve ser feito diretamente no comando SQL.
+
+3) Crie um script "acerto.php" que solicite ao usuário o código
+  do produto  que se deseja acertar o estoque e o novo valor para o estoque.
+
+4) Crie uma tabela "departamento" (id, nome) e crie uma chave
+   estrangeira opcional em "produto" (0..1), que referencie o id do
+   departamento. Insira os seguintes departamentos:
+   "Alimentação", "Bebidas", "Perfumaria", "Eletrônicos" e "Geral".
+   Ajuste, usando o PHPMyAdmin, o departamento de cada produto, deixando 
+   um deles sem departamento e dois produtos com o mesmo departamento.
+   
+   Então, crie um script dep.php que liste todos os departamentos com a
+   contagem de produtos que ele possui. A contagem deve ser realizada via SQL.
+   
+5) Ajuste o script "cadastro.php" para que seja possível informar o id
+   do departamento.

@@ -1,0 +1,7 @@
+classe filha - É um(A)?
+ - Exemplo: cliente É UMA pessoa? se sim, válido, se não, incorreto;
+
+trait - Define características que são comuns a diversaças classes
+      - Permite reutilização de código
+      - Evita códigos duplicados
+      - não pode herdar e implementar interfaces

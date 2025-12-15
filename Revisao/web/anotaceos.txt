@@ -1,0 +1,27 @@
+criar tabela
+
+<table>
+
+<thead>
+<tbody>
+<tfooter>
+
+<tr> - table row - uma linha da tabela
+
+<th> - table header
+<td>
+<table>
+    <thead>
+        <tr> 
+            <th>#</th>
+            <th>Nome</th>
+        </th>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Barcelona</td>
+        </tr>
+    </tbody>
+</table>

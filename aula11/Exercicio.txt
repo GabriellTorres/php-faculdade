@@ -1,0 +1,6 @@
+EXERCÍCIOS
+----------
+
+1)  Crie um cadastro de cidades em uma API RESTful. Use 
+    um Application Service ("Gestor") para realizar as operações, um    
+    Entidade 

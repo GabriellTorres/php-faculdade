@@ -1,0 +1,6 @@
+use vem despois do require_once
+
+use namespace\Classe
+
+para usar constante
+    use const namespace\constante

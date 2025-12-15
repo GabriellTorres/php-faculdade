@@ -1,0 +1,5 @@
+namespace
+    -deve ser a primeira declaração do arquivo
+    -declaração para encapsular o código "pacote"
+    -resolver conflitos de nome
+    -necessária para usar bibliotecas
